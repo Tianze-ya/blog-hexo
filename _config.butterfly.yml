@@ -1,5 +1,5 @@
-# Navigation bar settings (導航欄設置)
-# see https://butterfly.js.org/posts/4aa8abbe/##導航欄設置-Navigation-bar-settings
+# Navigation bar settings (导航栏设置)
+# see https://butterfly.js.org/posts/4aa8abbe/##导航栏设置-Navigation-bar-settings
 # --------------------------------------
 
 nav:
@@ -15,7 +15,7 @@ menu:
   分类: /categories/ || fas fa-folder-open
   关于: /about/ || fas fa-heart
 
-# Code Blocks (代碼相關)
+# Code Blocks (代码相关)
 # --------------------------------------
 
 highlight_theme: pale night #  darker / pale night / light / ocean / mac / mac light / false
@@ -25,7 +25,7 @@ highlight_shrink: false # true: shrink the code blocks / false: expand the code 
 highlight_height_limit: false # unit: px
 code_word_wrap: false
 
-# Social Settings (社交圖標設置)
+# Social Settings (社交图标设置)
 # formal:
 #   icon: link || the description || color
 social:
@@ -35,10 +35,10 @@ social:
   fab fa-github: https://github.com/Tianze-ya || Github
 
 
-# Image (圖片設置)
+# Image (图片设置)
 # --------------------------------------
 
-# Favicon（網站圖標）
+# Favicon（网站图标）
 favicon: /img/favicona.png
 
 # Avatar (头像)
@@ -59,7 +59,7 @@ default_top_img:
 archive_img:
 
 # If the banner of tag page not setting, it will show the top_img
-# note: tag page, not tags page (子標籤頁面的 top_img)
+# note: tag page, not tags page (子标签页面的 top_img)
 tag_img:
 
 # The banner image of tag page
@@ -68,7 +68,7 @@ tag_img:
 tag_per_img:
 
 # If the banner of category page not setting, it will show the top_img
-# note: category page, not categories page (子分類頁面的 top_img)
+# note: category page, not categories page (子分类页面的 top_img)
 category_img:
 
 # The banner image of category page
@@ -77,18 +77,18 @@ category_img:
 category_per_img:
 
 cover:
-  # display the cover or not (是否顯示文章封面)
+  # display the cover or not (是否显示文章封面)
   index_enable: true
   aside_enable: true
   archives_enable: true
-  # the position of cover in home page (封面顯示的位置)
+  # the position of cover in home page (封面显示的位置)
   # left/right/both
   position: both
-  # When cover is not set, the default cover is displayed (當沒有設置cover時，默認的封面顯示)
+  # When cover is not set, the default cover is displayed (当没有设置cover时，默认的封面显示)
   default_cover:
     - /img/default_cover.webp
 
-# Replace Broken Images (替換無法顯示的圖片)
+# Replace Broken Images (替换无法显示的图片)
 error_img:
   flink: /img/friend_404.gif
   post_page: /img/404.jpg
@@ -129,11 +129,11 @@ anchor:
   # Click the headline to scroll and update the anchor
   click_to_scroll: false
 
-# figcaption (圖片描述文字)
+# figcaption (图片描述文字)
 photofigcaption: false
 
 # copy settings
-# copyright: Add the copyright information after copied content (複製的內容後面加上版權信息)
+# copyright: Add the copyright information after copied content (复制的内容后面加上版权信息)
 copy:
   enable: true
   copyright:
@@ -192,7 +192,7 @@ related_post:
 # false: disable pagination
 post_pagination: 1
 
-# Displays outdated notice for a post (文章過期提醒)
+# Displays outdated notice for a post (文章过期提醒)
 noticeOutdate:
   enable: true
   style: flat # style: simple/flat
@@ -201,7 +201,7 @@ noticeOutdate:
   message_prev: It has been
   message_next: days since the last update, the content of the article may be outdated.
 
-# Footer Settings
+# 页脚设置
 # --------------------------------------
 footer:
   owner:
@@ -210,7 +210,7 @@ footer:
   custom_text:
   copyright: false # Copyright of theme and framework
 
-# aside (側邊欄)
+# aside (侧边栏)
 # --------------------------------------
 
 aside:
@@ -270,13 +270,13 @@ aside:
     order: -1 # Sort of order. 1, asc for ascending; -1, desc for descending
 
 # busuanzi count for PV / UV in site
-# 訪問人數
+# 访问人数
 busuanzi:
   site_uv: true
   site_pv: true
   page_pv: true
 
-# Time difference between publish date and now (網頁運行時間)
+# Time difference between publish date and now (网页运行时间)
 # Formal: Month/Day/Year Time or Year/Month/Day Time
 runtimeshow:
   enable: false
@@ -290,10 +290,10 @@ newest_comments:
   storage: 10 # unit: mins, save data to localStorage
   avatar: true
 
-# Bottom right button (右下角按鈕)
+# Bottom right button (右下角按钮)
 # --------------------------------------
 
-# Conversion between Traditional and Simplified Chinese (簡繁轉換)
+# Conversion between Traditional and Simplified Chinese (简繁转换)
 translate:
   enable: true
   # The text of a button
@@ -307,7 +307,7 @@ translate:
   # The text of the button when the language is Traditional Chinese
   msgToSimplifiedChinese: '简'
 
-# Read Mode (閲讀模式)
+# Read Mode (阅读模式)
 readmode: 2
 
 # dark mode
@@ -335,7 +335,7 @@ rightside_item_order:
   hide: # readmode,translate,darkmode,hideAside
   show: # toc,chat,comment
 
-# Math (數學)
+# Math (数学)
 # --------------------------------------
 # About the per_page
 # if you set it to true, it will load mathjax/katex script in each page (true 表示每一頁都加載js)
@@ -354,7 +354,7 @@ katex:
   hide_scrollbar: true
 
 # search (搜索)
-# see https://butterfly.js.org/posts/ceeb73f/#搜索系統
+# see https://butterfly.js.org/posts/ceeb73f/#搜索系统
 # --------------------------------------
 
 # Algolia search
@@ -418,14 +418,14 @@ disqus:
   apikey: # For newest comments widget
 
 # Alternative Disqus - Render comments with Disqus API
-# DisqusJS 評論系統，可以實現在網路審查地區載入 Disqus 評論列表，兼容原版
+# DisqusJS 评论系统，可以實現在網路審查地區載入 Disqus 評論列表，兼容原版
 # https://github.com/SukkaW/DisqusJS
 disqusjs:
   shortname:
   apikey:
   option:
 
-# livere (來必力)
+# livere (来必力)
 # https://www.livere.com/
 livere:
   uid:
@@ -575,7 +575,7 @@ microsoft_clarity:
 # Advertisement
 # --------------------------------------
 
-# Google Adsense (谷歌廣告)
+# Google Adsense (谷歌广告)
 google_adsense:
   enable: false
   auto_ads: true
@@ -583,13 +583,13 @@ google_adsense:
   client:
   enable_page_level_ads: true
 
-# Insert ads manually (手動插入廣告)
+# Insert ads manually (手動插入广告)
 # ad:
 #   index:
 #   aside:
 #   post:
 
-# Verification (站長驗證)
+# Verification (站长验证)
 # --------------------------------------
 
 site_verification:
@@ -651,7 +651,7 @@ mask:
   header: true
   footer: true
 
-# the position of bottom right button/default unit: px (右下角按鈕距離底部的距離/默認單位為px)
+# the position of bottom right button/default unit: px (右下角按钮距離底部的距離/默認單位為px)
 rightside_bottom:
 
 # Enter transitions (開啓網頁進入效果)
@@ -668,7 +668,7 @@ activate_power_mode:
 # Background effects (背景特效)
 # --------------------------------------
 
-# canvas_ribbon (靜止彩帶背景)
+# canvas_ribbon (静止彩带背景)
 # See: https://github.com/hustcc/ribbon.js
 canvas_ribbon:
   enable: false

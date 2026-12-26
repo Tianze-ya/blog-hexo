@@ -48,7 +48,7 @@ npm i hexo-theme-butterfly
 
 ## ⚙ 應用主題
 
-修改hexo配置文件`_config.yml`，把主題改為`Butterfly`
+修改hexo配置文件`_config.yml`，把主題改为`Butterfly`
 
 ```
 theme: butterfly
